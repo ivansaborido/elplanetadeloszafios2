@@ -52,8 +52,8 @@ jobs:
       - name: Publicar en Releases (descarga directa)
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.${{ github.run_number }}
-          name: El Planeta de los Zafios II 1.0.${{ github.run_number }}
+          tag_name: v2.0.${{ github.run_number }}
+          name: El Planeta de los Zafios II 2.0.${{ github.run_number }}
           body: APK de El Planeta de los Zafios II. Descárgalo desde el móvil e instálalo.
           files: Zafios-II.apk
 
